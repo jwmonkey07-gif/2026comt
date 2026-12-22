@@ -1,0 +1,5 @@
+weight = float(input("체중(kg) 입력>> "))
+height = float(input("키(cm) 입력>> "))
+heightm = height / 100
+bmi = weight / heightm**2
+print("BMI :", bmi)
