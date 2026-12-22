@@ -1,0 +1,19 @@
+a = float(input("첫번째 값 입력:"))
+b = float(input("두번째 값 입력:"))
+c = float(input("세번째 값 입력:"))
+square = a**2
+rectangle = a*b
+triangle = 0.5*a*b
+parallelogram = a*b
+trapezoid = c*((a+b)/2)
+rectangularbox = 2*a*b + 2*a*c + 2*b*c
+cube = 6*(a**2)
+circularring = 3.14*(a**2-b**2)
+print("square의 한변의 길이는 {}이고 넓이는 {}" .format(a, square))
+print("rectangle의 가로{}, 세로{}이고, 넓이는 {}" .format(a, b, rectangle))
+print("triangle의 밑변{}, 높이{}이고, 넓이는 {}" .format(a, b, triangle))
+print("parallelogram의 밑변{}, 높이{}이고 넓이는 {}" .format(a, b, parallelogram))
+print("trapezoid의 밑변{}, 윗변{}, 높이{}이고 넓이는 {}" .format(a, b, c, trapezoid))
+print("rectangularbox의 가로{}, 세로{}, 높이{}이고 겉넓이는 {}" .format(a, b, c, rectangularbox))
+print("cube의 변의 길이는{}이고, 겉넓이는 {}" .format(a, cube))
+print("circularring의 큰 반지름 길이는{}, 작은 반지름 길이는{}이고, 넓이는{}" .format(a, b, circularring))
