@@ -1,6 +1,5 @@
-num1 = int(input("2진수 입력>> "))
-a = num1 // 100      
-b = (num1 % 100) // 10   
-c = num1 % 10            
-num2 = a * 2**2 + b * 2**1 + c * 2**0
-print("변환된 10진수 :", num2)
+num = int(input("2진수 입력 >> "))
+part100 = num // 100
+part10 = (num % 100) // 10
+part1 = num % 10
+print("변환된 10진수 : ", part100*4 + part10*2 + part1)
