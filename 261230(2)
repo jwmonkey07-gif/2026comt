@@ -1,7 +1,7 @@
 import random
 
-hit = 0       # 안타 개수 (임의로 지은 변수 이름)
-homerun = 0   # 홈런 개수
+hit = 0       
+homerun = 0   
 money = int(input('시작하려면 500원을 투입하세요: '))
 
 while money != 500:
